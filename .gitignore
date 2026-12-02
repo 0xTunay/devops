@@ -1,0 +1,13 @@
+.env
+*.pem
+*.key
+.terraform/
+*.tfstate
+*.tfstate.*
+kubeconfig*
+*.log
+node_modules/
+__pycache__/
+.vscode/
+.idea/
+*.swp
